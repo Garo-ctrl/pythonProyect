@@ -25,7 +25,7 @@ def completar():
         num = int(input("Ingresa numero de tarea completado: "))
         if 1 <= num <= len(tareas):
             tarea = tareas.pop(num - 1)
-            print(f"Tarea '{tarea}',completada y eliminada.")
+            print(f"Tarea '{tarea}',completada y eliminada, vaya que sorpresa que termines algo .")
         else:
             print("Numero invalido.")
     except ValueError:
