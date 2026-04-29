@@ -9,7 +9,7 @@ insesion = True
 
 def mostrar():
     if len(tareas) == 0:
-        print("No hay tareas pendientes")
+        print("No hay tareas pendientes...")
     print("Tareas pendientes...\n")
     for i,pendientes in enumerate(tareas,start=1):
         print(f"{i}.{pendientes}")
