@@ -29,7 +29,7 @@ def completar():
         else:
             print("Numero invalido.")
     except ValueError:
-        print("Ingresa un numero valido.")
+        print("Ingresa un numero valido, seras tonto.")
 #PAGE ACTIVE
 while (insesion == True):
     print("")
